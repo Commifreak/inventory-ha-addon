@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.2
+
+- Count one disk read error once on Linux and show its sector ([#28](https://github.com/Commifreak/inventory/pull/28))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v0.5.2
+
 ## 0.5.1
 
 - Fix empty SATA ports shown as occupied on Linux and name unknown slot types ([#26](https://github.com/Commifreak/inventory/pull/26))
