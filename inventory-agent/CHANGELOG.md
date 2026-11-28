@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0
+
+- Monitor Linux software RAID: degraded arrays, last scrub and mismatches ([#31](https://github.com/Commifreak/inventory/pull/31))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v0.6.0
+
 ## 0.5.2
 
 - Count one disk read error once on Linux and show its sector ([#28](https://github.com/Commifreak/inventory/pull/28))
