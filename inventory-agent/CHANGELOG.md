@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1
+
+- Read last RAID scrub and logins from the journal of newer systemd ([#32](https://github.com/Commifreak/inventory/pull/32))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v0.6.1
+
 ## 0.6.0
 
 - Monitor Linux software RAID: degraded arrays, last scrub and mismatches ([#31](https://github.com/Commifreak/inventory/pull/31))
