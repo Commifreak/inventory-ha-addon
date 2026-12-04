@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.2
+
+- Keep RAID check history and disk error events across reboots ([#39](https://github.com/Commifreak/inventory/pull/39))
+- Show the next scheduled RAID check ([#36](https://github.com/Commifreak/inventory/pull/36))
+- Warn early on RAID member read errors and md bad blocks ([#35](https://github.com/Commifreak/inventory/pull/35))
+- Mark all disks of a root file system on software RAID as system disks ([#34](https://github.com/Commifreak/inventory/pull/34))
+- Label IPv6 addresses as temporary, stable, DHCPv6 or static ([#33](https://github.com/Commifreak/inventory/pull/33))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v0.6.2
+
 ## 0.6.1
 
 - Read last RAID scrub and logins from the journal of newer systemd ([#32](https://github.com/Commifreak/inventory/pull/32))
