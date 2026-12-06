@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0
+
+- Show the file name next to localized startup slowdown names ([#45](https://github.com/Commifreak/inventory/pull/45))
+- Show the startup slowdowns of the latest slow boot ([#44](https://github.com/Commifreak/inventory/pull/44))
+- Show boot performance with the slowest startup items ([#43](https://github.com/Commifreak/inventory/pull/43))
+- Show the configured time servers on the overview ([#42](https://github.com/Commifreak/inventory/pull/42))
+- Add an optional alert for newly installed software ([#41](https://github.com/Commifreak/inventory/pull/41))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.0.0
+
 ## 0.6.2
 
 - Keep RAID check history and disk error events across reboots ([#39](https://github.com/Commifreak/inventory/pull/39))
