@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Alert when a device enrolls ([#49](https://github.com/Commifreak/inventory/pull/49))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.0.1
+
 ## 1.0.0
 
 - Show the file name next to localized startup slowdown names ([#45](https://github.com/Commifreak/inventory/pull/45))
