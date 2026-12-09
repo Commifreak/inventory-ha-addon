@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0
+
+- Base the Home Assistant add-on image on Debian 13 ([#58](https://github.com/Commifreak/inventory/pull/58))
+- Do not report firmware updates as failed that were applied ([#57](https://github.com/Commifreak/inventory/pull/57))
+- Recognise failed firmware updates with fwupd 2.x ([#56](https://github.com/Commifreak/inventory/pull/56))
+- Leave services started after boot out of the startup slowdowns ([#55](https://github.com/Commifreak/inventory/pull/55))
+- Show the fwupd security level and metadata age with fwupd 2.x ([#53](https://github.com/Commifreak/inventory/pull/53))
+- Report Linux firmware via fwupd ([#51](https://github.com/Commifreak/inventory/pull/51))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.1.0
+
 ## 1.0.1
 
 - Alert when a device enrolls ([#49](https://github.com/Commifreak/inventory/pull/49))
