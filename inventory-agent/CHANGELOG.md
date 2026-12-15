@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.2.0
+
+- Do not report a fast startup re-application on devices without hibernation ([#96](https://github.com/Commifreak/inventory/pull/96))
+- Report the right-click menu by the key that still works on most devices ([#95](https://github.com/Commifreak/inventory/pull/95))
+- Keep the full right-click menu working after the November 2026 update ([#94](https://github.com/Commifreak/inventory/pull/94))
+- Battery percentage policy takes effect right away ([#93](https://github.com/Commifreak/inventory/pull/93))
+- Treat the phone panel in Start as not applicable without Phone Link ([#92](https://github.com/Commifreak/inventory/pull/92))
+- Apply changed policies within a minute instead of at the next check-in ([#91](https://github.com/Commifreak/inventory/pull/91))
+- Show whether Windows starts the 2023-signed boot manager ([#88](https://github.com/Commifreak/inventory/pull/88))
+- Show policy settings as clear states: On/Off, Full/Compact, per user ([#83](https://github.com/Commifreak/inventory/pull/83))
+- Show firmware without Secure Boot keys as a hint instead of an error ([#82](https://github.com/Commifreak/inventory/pull/82))
+- Manage enforced settings as policies: global, per area and per device ([#81](https://github.com/Commifreak/inventory/pull/81))
+- Let areas enforce the battery percentage and hide the Start mobile device panel ([#72](https://github.com/Commifreak/inventory/pull/72))
+- Let areas enforce Windows fast startup off and the full context menu ([#69](https://github.com/Commifreak/inventory/pull/69))
+- Show whether Windows still writes the boot diagnostics log ([#68](https://github.com/Commifreak/inventory/pull/68))
+- Name switched-off boot diagnostics as the reason for missing boot measurements ([#67](https://github.com/Commifreak/inventory/pull/67))
+- Merge bursts of graphics driver crash reports into one event ([#65](https://github.com/Commifreak/inventory/pull/65))
+- Explain when Windows stopped recording boots ([#64](https://github.com/Commifreak/inventory/pull/64))
+- Fix VRAM size and Adrenalin version of AMD graphics cards ([#63](https://github.com/Commifreak/inventory/pull/63))
+- Alert on graphics driver crashes ([#61](https://github.com/Commifreak/inventory/pull/61))
+- Show graphics cards with VRAM and driver version ([#60](https://github.com/Commifreak/inventory/pull/60))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.2.0
+
 ## 1.1.0
 
 - Base the Home Assistant add-on image on Debian 13 ([#58](https://github.com/Commifreak/inventory/pull/58))
