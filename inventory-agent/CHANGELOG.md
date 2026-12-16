@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0
+
+- List USB sticks and memory cards as volumes ([#114](https://github.com/Commifreak/inventory/pull/114))
+- Show the real number of command timeouts on Seagate disks ([#113](https://github.com/Commifreak/inventory/pull/113))
+- Show the installer dialogs in the Windows display language ([#112](https://github.com/Commifreak/inventory/pull/112))
+- Make agent self-updates more robust on Windows ([#106](https://github.com/Commifreak/inventory/pull/106))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.3.0
+
 ## 1.2.0
 
 - Do not report a fast startup re-application on devices without hibernation ([#96](https://github.com/Commifreak/inventory/pull/96))
