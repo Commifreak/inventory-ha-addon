@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.4.0
+
+- Show unreadable SMART values and smartctl errors as data collection problems ([#136](https://github.com/Commifreak/inventory/pull/136))
+- Name power button shutdowns in the power history ([#133](https://github.com/Commifreak/inventory/pull/133))
+- Name Windows Update and sign-in screen restarts correctly in the power history ([#131](https://github.com/Commifreak/inventory/pull/131))
+- Report Defender detections at every check-in ([#130](https://github.com/Commifreak/inventory/pull/130))
+- Show a power history of starts, sleeps and shutdowns ([#128](https://github.com/Commifreak/inventory/pull/128))
+- Show the Smart App Control state of Windows 11 devices ([#127](https://github.com/Commifreak/inventory/pull/127))
+- Detect and turn off web results of the new Windows search ([#126](https://github.com/Commifreak/inventory/pull/126))
+- Hide empty default values from the Windows autostart list ([#123](https://github.com/Commifreak/inventory/pull/123))
+- Keep NVMe disks whose drive reports an invalid counter ([#122](https://github.com/Commifreak/inventory/pull/122))
+- Fix display sizes, placeholder serials and phantom displays ([#121](https://github.com/Commifreak/inventory/pull/121))
+- Show the signed-in user in the "new device enrolled" alert ([#119](https://github.com/Commifreak/inventory/pull/119))
+- Show connected displays on the device overview ([#118](https://github.com/Commifreak/inventory/pull/118))
+- Group the policies by area and sort them by name ([#116](https://github.com/Commifreak/inventory/pull/116))
+- Add policies for file extensions, hidden files, Explorer start page and Start web search ([#115](https://github.com/Commifreak/inventory/pull/115))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.4.0
+
 ## 1.3.0
 
 - List USB sticks and memory cards as volumes ([#114](https://github.com/Commifreak/inventory/pull/114))
