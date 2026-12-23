@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.3
+
+- No changes to the agent; this release only changes the Inventory server.
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.4.3
+
 ## 1.4.2
 
 - Recognise old hard disks that report no rotation rate ([#147](https://github.com/Commifreak/inventory/pull/147))
