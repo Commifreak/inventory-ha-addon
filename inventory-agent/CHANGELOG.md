@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.1
+
+- Read RAID checks of Ubuntu's mdcheck script ([#138](https://github.com/Commifreak/inventory/pull/138))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.4.1
+
 ## 1.4.0
 
 - Show unreadable SMART values and smartctl errors as data collection problems ([#136](https://github.com/Commifreak/inventory/pull/136))
