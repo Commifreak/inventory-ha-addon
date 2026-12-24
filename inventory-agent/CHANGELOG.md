@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.5
+
+- Fix a false display collection problem on non-English Windows ([#153](https://github.com/Commifreak/inventory/pull/153))
+- Do not report an agent update interrupted by a shutdown as failed ([#152](https://github.com/Commifreak/inventory/pull/152))
+- Update a newly installed agent before its first report ([#151](https://github.com/Commifreak/inventory/pull/151))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.4.5
+
 ## 1.4.4
 
 - No changes to the agent; this release only changes the Inventory server.
