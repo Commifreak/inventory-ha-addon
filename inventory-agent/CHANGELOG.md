@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.6
+
+- Run an internet speed test on demand ([#155](https://github.com/Commifreak/inventory/pull/155))
+- Show the link speed of network adapters ([#154](https://github.com/Commifreak/inventory/pull/154))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.4.6
+
 ## 1.4.5
 
 - Fix a false display collection problem on non-English Windows ([#153](https://github.com/Commifreak/inventory/pull/153))
