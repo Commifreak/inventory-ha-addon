@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.7
+
+- Identify the disk of an error reliably across restarts ([#161](https://github.com/Commifreak/inventory/pull/161))
+- Treat built-in card readers as removable disks ([#157](https://github.com/Commifreak/inventory/pull/157))
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.4.7
+
 ## 1.4.6
 
 - Run an internet speed test on demand ([#155](https://github.com/Commifreak/inventory/pull/155))
