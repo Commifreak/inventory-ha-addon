@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.8
+
+- No changes to the agent; this release only changes the Inventory server.
+
+Release notes: https://github.com/Commifreak/inventory/releases/tag/v1.4.8
+
 ## 1.4.7
 
 - Identify the disk of an error reliably across restarts ([#161](https://github.com/Commifreak/inventory/pull/161))
